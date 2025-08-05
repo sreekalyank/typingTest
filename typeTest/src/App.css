@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #2c3e50, #3498db);
+  color: #fff;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.5);
+  width: 90%;
+  max-width: 700px;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #f1c40f;
+  text-align: center;
+}
+
+.text-box {
+  border: 1px solid #ccc;
+  background: #ffffff;
+  color: black;
+  padding: 10px;
+  min-height: 100px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  font-family: monospace;
+  font-size: 16px;
+}
+
+.input-box {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  resize: none;
+  outline: none;
+  color: black;
+}
+
+.submit-btn, .restart-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #27ae60;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.submit-btn:hover, .restart-btn:hover {
+  background: #2ecc71;
+}
+
+.timer {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* Default styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Light Theme */
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Dark Theme */
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Example: Text box styles */
+.text-box {
+  border: 1px solid currentColor;
+  padding: 10px;
+  border-radius: 5px;
+}
